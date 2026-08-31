@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/mnt/c/Users/Usuario/Desktop/ATR/tictactoe/tictactoe/src/tic_tac_toe.cpp" "CMakeFiles/tic_tac_toe.dir/src/tic_tac_toe.cpp.o" "gcc" "CMakeFiles/tic_tac_toe.dir/src/tic_tac_toe.cpp.o.d"
+  "/mnt/c/Users/Usuario/Desktop/ATR/tictactoe_resolvido/src/tic_tac_toe.cpp" "CMakeFiles/tic_tac_toe.dir/src/tic_tac_toe.cpp.o" "gcc" "CMakeFiles/tic_tac_toe.dir/src/tic_tac_toe.cpp.o.d"
   )
 
 # Targets to which this target links.

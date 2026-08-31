@@ -1,5 +1,5 @@
 CMakeFiles/tic_tac_toe.dir/src/tic_tac_toe.cpp.o: \
- /mnt/c/Users/Usuario/Desktop/ATR/tictactoe/tictactoe/src/tic_tac_toe.cpp \
+ /mnt/c/Users/Usuario/Desktop/ATR/tictactoe_resolvido/src/tic_tac_toe.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/11/iostream \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h \

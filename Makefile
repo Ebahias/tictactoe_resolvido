@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/Usuario/Desktop/ATR/tictactoe/tictactoe
+CMAKE_SOURCE_DIR = /mnt/c/Users/Usuario/Desktop/ATR/tictactoe_resolvido
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/Usuario/Desktop/ATR/tictactoe/tictactoe
+CMAKE_BINARY_DIR = /mnt/c/Users/Usuario/Desktop/ATR/tictactoe_resolvido
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/Usuario/Desktop/ATR/tictactoe/tictactoe/CMakeFiles /mnt/c/Users/Usuario/Desktop/ATR/tictactoe/tictactoe//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/Usuario/Desktop/ATR/tictactoe_resolvido/CMakeFiles /mnt/c/Users/Usuario/Desktop/ATR/tictactoe_resolvido//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/Usuario/Desktop/ATR/tictactoe/tictactoe/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/Usuario/Desktop/ATR/tictactoe_resolvido/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
